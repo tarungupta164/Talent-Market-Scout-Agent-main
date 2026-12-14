@@ -1,0 +1,8 @@
+# Replace the site name with your Elastic IP written with dashes, for example 3-110-20-5.sslip.io
+# Replace the hash with the output of: docker run --rm caddy caddy hash-password
+{$SITE_NAME} {
+	basic_auth {
+		reviewer {$BASIC_AUTH_HASH}
+	}
+	reverse_proxy app:8000
+}

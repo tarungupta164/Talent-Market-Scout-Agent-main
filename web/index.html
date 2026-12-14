@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talent Market Scout</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="brand"><span class="logo" aria-hidden="true"></span><strong>Talent Market Scout</strong></nav>
+      <div class="hero-body">
+      <h1>Know the hiring market before you post the job.</h1>
+      <p class="lede">Enter a role and a place. The agent reads live job postings and reports demand, pay, skills and how hard the role is to fill.</p>
+      <form id="start" class="search">
+        <label for="request" class="sr">Hiring request</label>
+        <input id="request" maxlength="300" placeholder="Data Analyst, Bangalore" autocomplete="off" required>
+        <button id="go" type="submit">Get the brief</button>
+      </form>
+      <label class="review"><input id="review" type="checkbox"> Let me review the search plan before it runs</label>
+      <p class="examples">
+        <button type="button" class="chip" data-example="Data Analyst, Bangalore">Data Analyst, Bangalore</button>
+        <button type="button" class="chip" data-example="Engineer, Texas">Engineer, Texas</button>
+        <span>The second one is vague on purpose, so the agent asks you a question.</span>
+      </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="progress" class="progress" hidden aria-live="polite">
+      <ol id="steps">
+        <li data-step="understand">Understand the request</li>
+        <li data-step="find">Find postings</li>
+        <li data-step="read">Read postings</li>
+        <li data-step="compute">Compute the numbers</li>
+        <li data-step="write">Write the brief</li>
+      </ol>
+      <p id="status" role="status"></p>
+    </section>
+
+    <form id="ask" class="ask" hidden>
+      <h2>One quick check before searching</h2>
+      <p class="muted">Your request could mean more than one thing. Leave a field empty if you have no preference.</p>
+      <div id="questions"></div>
+      <button type="submit" class="primary">Continue</button>
+    </form>
+
+    <form id="plan" class="ask" hidden>
+      <h2>Here is what the agent plans to search</h2>
+      <dl id="plan-view" class="plan-view"></dl>
+      <label for="feedback" class="muted">Want a change? Describe it, for example "also search BI Analyst". Leave empty to run as planned.</label>
+      <input id="feedback" maxlength="300" autocomplete="off">
+      <button type="submit" class="primary">Run the search</button>
+    </form>
+
+    <p id="error" class="error" role="alert" hidden></p>
+    <article id="brief" hidden></article>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

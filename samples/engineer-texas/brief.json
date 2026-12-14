@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "role": "Software engineer",
+  "location": "Austin, Texas",
+  "no_data": false,
+  "summary": "The software engineering job market in Austin, Texas shows strong hiring activity across diverse companies. Employers are actively seeking candidates skilled in core programming languages and artificial intelligence. Overall compensation remains robust for technical talent in this location.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "Hiring velocity is high, with 49% posted in the last 7 days.",
+      "evidence_key": "demand.recent_7d_share",
+      "evidence_postings": 253,
+      "confidence": "High",
+      "evidence_posting_ids": [
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994772344",
+        "5996233668"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "The overall median salary reaches 169,050 USD per year.",
+      "evidence_key": "pay.median",
+      "evidence_postings": 56,
+      "confidence": "High",
+      "evidence_posting_ids": [
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "5968756436"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "The core salary range spans 133,488 USD to 185,750 USD per year.",
+      "evidence_key": "pay.middle_50",
+      "evidence_postings": 56,
+      "confidence": "High",
+      "evidence_posting_ids": [
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "5968756436"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "Top requested skills for candidates are AI (34), Java (19), Python (13), C++ (12), and .NET (11).",
+      "evidence_key": "skills.top",
+      "evidence_postings": 239,
+      "confidence": "High",
+      "evidence_posting_ids": [
+        "5975947797",
+        "5994422570",
+        "5996234281",
+        "5989975507",
+        "5993735106"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "low": 133000,
+      "high": 186000,
+      "currency": "USD",
+      "period": "annual",
+      "sample_size": 56
+    },
+    "salary_band_note": null,
+    "top_skills": [
+      "AI",
+      "Java",
+      "Python",
+      "C++",
+      ".NET",
+      "Linux"
+    ]
+  },
+  "outlook": {
+    "rating": "Hard to fill",
+    "reason": "This market is hard to fill due to a high demand volume of 253 relevant postings across 136 different employers."
+  },
+  "run_notes": {
+    "request_text": "Engineer, Texas",
+    "questions_and_answers": [
+      {
+        "round": 1,
+        "question": "What type of engineering role are you looking for (e.g., software, mechanical, civil)?",
+        "answer": "Software engineer"
+      },
+      {
+        "round": 1,
+        "question": "Which specific city in Texas are you targeting (e.g., Austin, Houston, Dallas)?",
+        "answer": "Austin"
+      }
+    ],
+    "search_plan": {
+      "title_variants": [
+        "Software Engineer",
+        "Software Developer",
+        "Full Stack Engineer",
+        "Backend Engineer",
+        "Frontend Engineer"
+      ],
+      "where": "Austin, Texas",
+      "country": "us",
+      "max_days_old": 30,
+      "target_postings": 150
+    },
+    "fetch_rounds": 1,
+    "adzuna_total_matches": 2107,
+    "unique_postings_fetched": 298,
+    "postings_relevant": 253,
+    "salary_samples": 56,
+    "assumptions": [],
+    "warnings": [
+      "Skill counts come from short description snippets and are a lower bound."
+    ],
+    "data_source": "Adzuna Jobs API",
+    "generated_at": "2026-12-13T06:12:15.869603Z"
+  }
+}

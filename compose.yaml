@@ -1,0 +1,23 @@
+services:
+  app:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    expose:
+      - "8000"
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    environment:  # read from .env next to this file
+      SITE_NAME: ${SITE_NAME}
+      BASIC_AUTH_HASH: ${BASIC_AUTH_HASH}
+    depends_on:
+      - app
+volumes:
+  caddy_data:

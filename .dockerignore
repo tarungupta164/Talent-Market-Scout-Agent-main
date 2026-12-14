@@ -1,0 +1,12 @@
+.env
+.git
+.agent
+.venv
+runs
+tests
+docs
+samples
+__pycache__
+.pytest_cache
+.ruff_cache
+*.pdf
