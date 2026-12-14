@@ -1,4 +1,4 @@
-# Talent Market Scout Agent - https://16-176-87-111.sslip.io
+# Talent Market Scout Agent
 
 Give it a hiring request such as "Data Analyst, Bangalore". If the request is unclear it asks you 1 to 3 questions,
 then it pulls live job postings from Adzuna, reads them, and writes a short market brief:
@@ -17,13 +17,8 @@ A one-page summary of the design is in [WRITEUP.md](WRITEUP.md).
 
 ![Home page](docs/screenshots/01-home.jpg)
 
-## Live demo
 
-**https://16-176-87-111.sslip.io**
 
-The page asks for a username and password. They are shared with the submission, not here, because every brief
-calls paid APIs. A brief takes 2 to 3 minutes. Try "Engineer, Texas" to see the follow-up questions, or tick
-"Let me review the search plan" to approve the plan before it runs.
 
 ## Contents
 
